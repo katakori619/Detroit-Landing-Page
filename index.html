@@ -1,0 +1,326 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+    <title>Task 5</title>
+  </head>
+  <body class="dark:bg-black dark:text-white transition-colors duration-300">
+    <nav
+      id="navbar"
+      class="flex justify-between p-5 bg-[#a0aecd] dark:bg-[#031337] items-center fixed top-0 w-full shadow-xl z-[9999]"
+    >
+      <div class="icon">
+        <span class="font-bold text-xl">Detroit Tech</span>
+      </div>
+      <ul class="flex gap-3">
+        <li><a href="#home">Hero</a></li>
+        <li><a href="#tools">Features</a></li>
+        <li><a href="#reviews">Testimonials</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contactUs">Contact us</a></li>
+      </ul>
+      <button class="darkModeToggle border-0 cursor-pointer">
+        <i class="fa-solid fa-moon text-xl"></i>
+      </button>
+    </nav>
+    <button
+      class="toggle fixed top-4 right-4 cursor-pointer p-4 z-[999] hidden"
+      id="toggle"
+    >
+      <i class="fa-solid fa-bars text-xl"></i>
+    </button>
+    <aside
+      class="gap-y-3 transition-all duration-300 bg-[#a0aecd] dark:bg-[#031337] h-full w-[200px] px-10 py-7 fixed right-0 hidden translate-x-full z-[99] shadow-2xl"
+      id="sidebar"
+    >
+      <div class="navbar flex flex-col justify-center h-[50%]">
+        <div class="icon mb-10 font-bold">
+          <span class="text-xl">Detroit Tech</span>
+        </div>
+        <ul class="list2 flex flex-col gap-y-2">
+          <li><a href="#home">Hero</a></li>
+          <li><a href="#tools">Features</a></li>
+          <li><a href="#reviews">Testimonials</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contactUs">Contact us</a></li>
+        </ul>
+        <div class="mt-8 cursor-pointer darkModeToggle">
+          <i class="fa-solid fa-moon text-xl cursor-pointer"></i>
+        </div>
+      </div>
+    </aside>
+    <main>
+      <div
+        class="w-full h-[75%] md:mt-16 flex flex-col justify-center items-center gap-y-8 text-center"
+        id="home"
+      >
+        <h1 class="font-bold text-3xl">Detroit main page</h1>
+        <p class="px-8">
+          With Detroit, you will communicate with your team effectively keeping
+          everything clean
+        </p>
+        <button
+          class="p-5 border-0 bg-[#a0aecd] dark:bg-[#031337] rounded-xl cursor-pointer"
+        >
+          Start Now
+        </button>
+      </div>
+      <div
+        class="py-8 w-full bg-[#a0aecd] dark:bg-[#031337] flex flex-col items-center reveal"
+        id="tools"
+      >
+        <h2 class="text-center font-bold text-2xl mb-10 px-4">
+          Provided Tools
+        </h2>
+        <div
+          class="grid md:grid-cols-3 lg:gap-10 md:gap-6 gap-y-3 md:gap-y-0 w-3/4"
+        >
+          <div
+            class="text-center rounded-2xl transition-all duration-300 dark:hover:shadow-white dark:hover:shadow-2xl hover:shadow-2xl p-9  hover:translate-x-0.5 hover:translate-y-0.5 cursor-pointer"
+          >
+            <div>
+              <i class="fa-solid fa-microphone text-xl mb-6"></i>
+            </div>
+            <h3 class="font-bold text-xl mb-9">Voice servers</h3>
+            <p>
+              You will be provided with several servers were you can launch more
+              than one meeting in the same time
+            </p>
+          </div>
+          <div
+            class="text-center rounded-2xl transition-all duration-300 dark:hover:shadow-white dark:hover:shadow-2xl hover:shadow-2xl p-9 hover:translate-x-0.5 hover:translate-y-0.5 cursor-pointer"
+          >
+            <div>
+              <i class="fa-solid fa-file text-xl mb-6"></i>
+            </div>
+            <h3 class="font-bold text-xl mb-9">Files Management</h3>
+            <p>You can organize and store your files in a more organized way</p>
+          </div>
+          <div
+            class="text-center hover:shadow-2xl transition-all duration-300 dark:hover:shadow-white dark:hover:shadow-2xl rounded-2xl p-9 hover:translate-x-0.5 hover:translate-y-0.5 cursor-pointer"
+          >
+            <div>
+              <i class="fa-solid fa-database text-xl mb-6"></i>
+            </div>
+            <h3 class="font-bold text-xl mb-9">Task luanching platforms</h3>
+            <p>
+              You will have the ability to launch tasks for separated groups,
+              each one will have a separated platform
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="py-8 w-full mt-12 flex flex-col items-center reveal"
+        id="reviews"
+      >
+        <h2 class="text-center font-bold text-2xl mb-10 px-4">
+          Our Customers Reviews
+        </h2>
+        <div
+          class="grid md:grid-cols-3 lg:gap-10 md:gap-6 gap-y-3 md:gap-y-0 w-3/4"
+        >
+          <div
+            class="rounded-2xl transition-all duration-300 hover:shadow-2xl dark:hover:shadow-white dark:hover:shadow-2xl p-9 hover:translate-x-0.5 hover:translate-y-0.5 cursor-pointer"
+          >
+            <p>
+              Detroit really helped us with these advanced communication tools
+              and providing easy usable tools that can anyone use
+            </p>
+            <p class="font-bold mt-6">"Boa Hankock, HR"</p>
+          </div>
+          <div
+            class="rounded-2xl transition-all duration-300 hover:shadow-2xl p-9 dark:hover:shadow-white dark:hover:shadow-2xl hover:translate-x-0.5 hover:translate-y-0.5 cursor-pointer"
+          >
+            <p>
+              Detroit was the one which we were missing, Easy tools to use, high
+              performance and provide high variety
+            </p>
+            <p class="font-bold mt-6">"Devi de xebec, Project Manager"</p>
+          </div>
+          <div
+            class="hover:shadow-2xl transition-all duration-300 rounded-2xl dark:hover:shadow-white dark:hover:shadow-2xl p-9 hover:translate-x-0.5 hover:translate-y-0.5 cursor-pointer"
+          >
+            <p>
+              Very nice and easy tools to use and really effective in providing
+              tools and platforms needed for good communication between teams
+            </p>
+            <p class="font-bold mt-6">
+              "Marshall de tetch, Senior front-end developer"
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="w-full bg-[#a0aecd] dark:bg-[#031337] py-10 reveal"
+        id="pricing"
+      >
+        <div class="flex flex-col items-center py-8">
+          <div class="text-center">
+            <h2 class="text-2xl font-bold mb-12">Choose your plan</h2>
+          </div>
+          <div
+            class="plans grid md:grid-cols-3 w-3/4 lg:gap-10 md:gap-6 gap-y-3 md:gap-y-0"
+          >
+            <div
+              class="border-2 border-black rounded-xl p-5 transition-all duration-300 hover:shadow-2xl hover:translate-x-0.5 hover:translate-y-0.5 cursor-pointer"
+            >
+              <h3 class="text-2xl font-bold text-center my-10">Free Plan</h3>
+              <p class="text-center mb-10">
+                <span class="text-2xl font-bold">$0</span>/Months
+              </p>
+              <div class="cons">
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>Limited number of
+                  projects
+                </p>
+                <p><i class="fa-solid fa-arrow-right me-2"></i>Basic Usage</p>
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>Limited services
+                  provided
+                </p>
+                <p><i class="fa-solid fa-arrow-right me-2"></i>No security</p>
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>basic
+                  communication tools
+                </p>
+              </div>
+              <div class="w-full flex justify-center mt-6">
+                <button
+                  class="p-3 border-0 bg-black text-white rounded-xl cursor-pointer"
+                >
+                  Get started
+                </button>
+              </div>
+            </div>
+            <div
+              class="border-2 border-[#0c4cd5] dark:border-[#5514b7] rounded-xl p-5 transition-all duration-300 hover:shadow-2xl hover:translate-x-0.5 hover:translate-y-0.5 cursor-pointer"
+            >
+              <h3 class="text-2xl font-bold text-center my-10">
+                Professional Plan
+              </h3>
+              <p class="text-center mb-10">
+                <span class="text-2xl font-bold">$30</span>/Months
+              </p>
+              <div class="cons">
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>Unlimited number
+                  of projects
+                </p>
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>Advanced
+                  Communication tools
+                </p>
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>UnLimited services
+                  provided
+                </p>
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>Tasks scheduling
+                </p>
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>Unlimited channels
+                </p>
+              </div>
+              <div class="w-full flex justify-center mt-6">
+                <button
+                  class="p-3 border-0 bg-black text-white rounded-xl cursor-pointer"
+                >
+                  Choose Pro
+                </button>
+              </div>
+            </div>
+            <div
+              class="border-2 border-black rounded-xl p-5 transition-all duration-300 hover:shadow-2xl hover:translate-x-0.5 hover:translate-y-0.5 cursor-pointer"
+            >
+              <h3 class="text-2xl font-bold text-center my-10">Company Plan</h3>
+              <p class="text-center mb-10">
+                <span class="text-2xl font-bold">$90</span>/Months
+              </p>
+              <div class="cons">
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>Unlimited number
+                  of projects
+                </p>
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>very high
+                  performance Communication tools
+                </p>
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>Security check
+                </p>
+                <p>
+                  <i class="fa-solid fa-arrow-right me-2"></i>Tasks scheduling
+                </p>
+                <p><i class="fa-solid fa-arrow-right me-2"></i>Admin system</p>
+              </div>
+              <div class="w-full flex justify-center mt-6">
+                <button
+                  class="p-3 border-0 bg-black text-white rounded-xl cursor-pointer"
+                >
+                  Start Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer
+      class="w-full bg-white dark:bg-[#072057] py-7 flex flex-col items-center reveal"
+      id="contactUs"
+    >
+      <h2 class="text-2xl font-bold mb-3 sm:mb-10">Contact Us</h2>
+      <div
+        class="w-3/4 flex flex-col items-center sm:flex-row sm:justify-between links"
+      >
+        <a
+          href="https://github.com/katakori619"
+          target="_blank"
+          class="transition-all duration-300 mb-3 sm:mb-0"
+        >
+          <span>Githup</span>
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a
+          href="https://www.facebook.com/profile.php?id=100005399925866"
+          target="_blank"
+          class="transition-all duration-300 mb-3 sm:mb-0 hover:text-[#0c4cd5]"
+        >
+          <span>Facebook</span>
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/khalid-medhat-5133b62b0/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BvhziMvfGT6qVG7RhH2ONgA%3D%3D"
+          target="_blank"
+          class="transition-all duration-300 mb-3 sm:mb-0 hover:text-[#0c4cd5]"
+        >
+          <span>LinkedIn</span>
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a class="transition-all duration-300 mb-3 sm:mb-0 cursor-pointer">
+          <span>01550799857</span>
+          <i class="fa-solid fa-phone"></i>
+        </a>
+      </div>
+    </footer>
+    <script
+      src="https://kit.fontawesome.com/bd735b1809.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="task5.js"></script>
+  </body>
+</html>
